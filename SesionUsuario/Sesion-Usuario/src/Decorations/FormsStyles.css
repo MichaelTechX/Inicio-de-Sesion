@@ -1,0 +1,22 @@
+.formulario {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+}
+
+.formulario form {
+    display: grid;
+    grid-template-columns: 1;
+    height: 100%;
+    padding: 2%;
+    align-items: center;
+}
+
+.formulario div {
+    display: flex;
+    flex-direction: row;
+    padding: 0% 4%;
+    align-items: center;
+    margin: 2%;
+    justify-content: space-between;
+}

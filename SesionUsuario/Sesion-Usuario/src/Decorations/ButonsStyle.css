@@ -1,0 +1,55 @@
+.btn {
+    border: none;
+    border-radius: 20px;
+    padding: 3%;
+    height: 50%;
+    width: 20%;
+    transition: transform 0.1s ease-in-out;
+}
+
+.btn:hover {
+    background-color: #FFFF;
+    cursor: pointer;
+}
+
+.btn:active {
+    transform: scale(0.9);
+}
+
+.register {
+    background-color: white;
+    border: 1px solid blue;
+}
+
+.register:hover {
+    background: #949292;
+    color: white;
+    border: 1px solid white;
+}
+
+.signin {
+    background-color: #007bff;
+    color: white;
+
+
+}
+
+.signin:hover {
+    background-color: #0056b3;
+    border: 1px solid black;
+}
+
+.ico {
+    width: 12%;
+    height: 12%;
+    padding: 2%;
+    margin: 1%;
+    border: 1px solid grey;
+    border-radius: 50%;
+}
+
+.ico img {
+    width: 70%;
+    height: 70%;
+
+}
