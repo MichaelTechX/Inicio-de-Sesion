@@ -1,7 +1,6 @@
 
 import "../Decorations/ButonsStyle.css"
 
-
 const Subsmts = ({ func }) => {
     return (
         <div>

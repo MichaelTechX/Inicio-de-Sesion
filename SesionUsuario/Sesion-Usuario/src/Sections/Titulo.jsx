@@ -6,13 +6,13 @@ que decida pasarse como parametro
 */
 
 
-const Titulo = ({ nombre = "" }) => {
+const Title = ({ nombre = "" }) => {
     return (
         <h1> {nombre} </h1>
     )
 };
 
-const Titulo2 = ({ nombre1 = "", nombre2 = "", color1 = "black", color2 = "black" }) => {
+const TitleColor = ({ nombre1 = "", nombre2 = "", color1 = "black", color2 = "black" }) => {
     const stle1 = { color: color1 };
     const stle2 = { color: color2 };
     return (
@@ -21,8 +21,8 @@ const Titulo2 = ({ nombre1 = "", nombre2 = "", color1 = "black", color2 = "black
 };
 
 export {
-    Titulo,
-    Titulo2,
+    Title,
+    TitleColor,
 }
 
 

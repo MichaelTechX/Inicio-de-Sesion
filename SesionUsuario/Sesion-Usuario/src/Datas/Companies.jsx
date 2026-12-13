@@ -7,9 +7,9 @@ import macicon from "../assets/icons/mac-icon.png"
 const Compans = () => {
     return (
         <div className='icons'>
-            <button className='btn ico'><img src={googleicon} alt="google" /></button>
-            <button className='btn ico'><img src={macicon} /> </button>
-            <button className='btn ico'><img src={appleicon} /></button>
+            <button className='btn ico' type="button"><img src={appleicon} /></button>
+            <button className='btn ico' type="button"><img src={googleicon} alt="google" /></button>
+            <button className='btn ico' type="button"><img src={macicon} /> </button>
         </div>
     )
 };
