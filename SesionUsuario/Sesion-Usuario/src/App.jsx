@@ -1,11 +1,12 @@
-import { Agrees } from "./Sections/Agrees.jsx"
+import { Agreed } from "./frontend/Sections/Agreed.jsx"
+
 
 export function App() {
 
 
   return (
     <>
-      <Agrees/>
+      <Agreed/>
     </>
   );
 };

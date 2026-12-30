@@ -1,9 +1,9 @@
 import { useState } from 'react';
-import { Titulo } from '../sections/Titulo.jsx'
+import { Title } from '../sections/Titulo.jsx'
 import { SignUp } from '../Formss/InicioSesion.jsx'
 import { Register } from '../Formss/Registrarse.jsx'
 
-const Agrees = () => {
+const Agreed = () => {
   const [inAgrees, setInAgrees] = useState(true);
   const handClick = () => {
     setInAgrees(prev => !prev);
@@ -20,7 +20,7 @@ const Agrees = () => {
 
 
 export {
-    Agrees,
+    Agreed,
 };
 
 

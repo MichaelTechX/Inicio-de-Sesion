@@ -1,4 +1,4 @@
-import { TitleColor } from "./Titulo"
+import { TitleColor } from "./Titulo.jsx"
 
 const TitleImage = ({ img = "", nom1 ="", nom2="", clr1 ="black", clr2="black"}) => {
 

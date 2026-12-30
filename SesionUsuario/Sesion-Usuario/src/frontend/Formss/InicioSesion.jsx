@@ -1,13 +1,13 @@
 /*
 Componente que proporciona un boton directo para el inicio de sesion
 */
+/* Componentes */
 import { TitleImage } from "../Sections/Image.jsx"
 import { Title } from "../Sections/Titulo.jsx"
 import { FormSignUp } from "./FormSignUp.jsx"
-
+/* Archivos de estilado */
 import "../Decorations/SessionStyle.css"
-
-
+/* Imagenes */
 import triceraico from "../assets/Logos/TriceraTalk-Logo.png"
 
 const SignUp = ({ func }) => {
